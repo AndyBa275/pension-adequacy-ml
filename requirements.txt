@@ -1,0 +1,12 @@
+python==3.14.3
+tensorflow==2.20.0
+torch==2.11.0
+torch-geometric==2.7.0
+scikit-learn==1.6.1
+xgboost==3.0.2
+imbalanced-learn==0.13.0
+pandas==3.0.2
+numpy==2.4.4
+matplotlib==3.11.0
+joblib==1.5.1
+openpyxl
